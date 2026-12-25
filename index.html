@@ -163,7 +163,7 @@ function math(){ if(!window.renderMathInElement) return;
               {left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}],
   throwOnError:false, strict:false}); } finally{ console.warn=warn; } }
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
-function endpoint(){ try{return localStorage.getItem('qlxDriveEndpoint')||'';}catch(e){return '';} }
+function endpoint(){ try{return localStorage.getItem('qlxDriveEndpoint')||'https://script.google.com/macros/s/AKfycbzaASaJB7LxLBJHReM00lngGPTpr5fD_93raDVlqc_j-PfiD8mYVuiO3jTBPTqzrYy0/exec';}catch(e){return '';} }
 
 function home(){
   app.innerHTML =
